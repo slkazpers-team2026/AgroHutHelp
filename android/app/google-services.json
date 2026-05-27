@@ -1,0 +1,29 @@
+{
+  "project_info": {
+    "project_number": "208832767385",
+    "project_id": "agro-hut-help",
+    "storage_bucket": "agro-hut-help.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:208832767385:android:af5a0d088ebb141b071f08",
+        "android_client_info": {
+          "package_name": "com.agrohut.agro_hut_help"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyBzcPJK76mDcro9EVaYEW3495z_56sXuGg"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
